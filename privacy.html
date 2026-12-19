@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Melancholynee Aerie Studio</title>
+  <meta
+    name="description"
+    content="Privacy Policy for Melancholynee Aerie Studio describing OAuth data handling, local storage, and account control."
+  />
+  <link rel="icon" type="image/png" href="./images/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img
+          class="brand-emblem"
+          src="./images/app-icon.png"
+          alt="Melancholynee Aerie Studio cobalt floral ribbon crest"
+          width="44"
+          height="44"
+        />
+        <span class="brand-text">
+          <span class="brand-title">Melancholynee Aerie</span>
+          <span class="brand-sub">Editorial Visual Studio</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="./index.html">Home</a>
+        <a href="./index.html#lookbook">Lookbook</a>
+        <a href="./index.html#curation">Studio Workflow</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
+        <a
+          class="nav-pill"
+          href="https://www.pinterest.com/melancholyneaerie/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          @melancholyneaerie
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-shell">
+    <div class="container">
+      <article class="doc-card">
+        <p class="section-kicker">Legal &amp; API Transparency</p>
+        <h1>Privacy Policy</h1>
+        <p class="doc-updated">Effective Date: December 18, 2026 &middot; Melancholynee Aerie Studio</p>
+
+        <div class="callout-box">
+          <strong>Summary:</strong> Melancholynee Aerie Studio is a private editorial curation and
+          scheduling workspace operated for our own creator profile
+          (<strong>@melancholyneaerie</strong>). We never sell, rent, or distribute Pinterest data
+          to third-party advertisers, data brokers, or external networks.
+        </div>
+
+        <h2>1. Who We Are</h2>
+        <p>
+          This Privacy Policy explains how <strong>Melancholynee Aerie Studio</strong> (&ldquo;the
+          Studio&rdquo;, &ldquo;we&rdquo;, or &ldquo;our&rdquo;) handles data accessed through our
+          website and official Pinterest API v5 integration. Our official Pinterest profile is
+          <a href="https://www.pinterest.com/melancholyneaerie/" target="_blank" rel="noopener noreferrer"
+            >https://www.pinterest.com/melancholyneaerie/</a
+          >.
+        </p>
+
+        <h2>2. Information We Access via the Pinterest API</h2>
+        <p>
+          When the account owner explicitly authorizes OAuth 2.0 access, the Studio requests only the
+          scopes necessary to organize boards and publish owner-approved Pins:
+        </p>
+        <ul>
+          <li><strong>Account Profile (<code>user_accounts:read</code>):</strong> Used solely to verify connection status for the authorized creator account.</li>
+          <li><strong>Boards (<code>boards:read</code>, <code>boards:write</code>):</strong> Used to sync board names and descriptions locally so drafts can be matched to the most relevant board or placed on an owner-approved board.</li>
+          <li><strong>Pins (<code>pins:read</code>, <code>pins:write</code>):</strong> Used to read existing published state and create Pins only after explicit human approval in the dashboard.</li>
+        </ul>
+
+        <h2>3. How Data Is Stored and Protected</h2>
+        <ul>
+          <li><strong>Private Local Storage:</strong> OAuth access/refresh tokens, draft metadata, and board caches are stored locally on the Studio owner&rsquo;s private workstation (<code>0600</code> owner-only file permissions for credential files and local SQLite database).</li>
+          <li><strong>No Unattended Bulk Scraping or Spam:</strong> The Studio does not scrape third-party Pinterest user profiles, harvest follower lists, or publish Pins without prior manual review.</li>
+          <li><strong>No Third-Party Sharing:</strong> Pinterest API tokens and board/Pin records are never sold, shared with external marketers, or used to train third-party advertising models.</li>
+          <li><strong>Optional Vision Analysis:</strong> Local images selected by the owner may be analyzed to draft alt text, titles, and editorial descriptions for human review before any publication.</li>
+        </ul>
+
+        <h2>4. Data Retention &amp; Revoking Access</h2>
+        <p>
+          We retain Pinterest OAuth tokens and synced board metadata only while the account remains
+          connected to the Studio. The owner may disconnect at any time inside the Studio dashboard
+          (or revoke app access directly from Pinterest Account Settings &rarr; Security &amp; Logins),
+          which immediately clears locally stored OAuth tokens.
+        </p>
+
+        <h2>5. Cookies &amp; Analytics on This Website</h2>
+        <p>
+          This static website does not run third-party advertising trackers, behavioral profiling
+          scripts, or invasive cookies. Standard web-host server logs (such as IP address and request
+          timestamp) may be processed temporarily by our static hosting provider purely for security
+          and uptime.
+        </p>
+
+        <h2>6. Contact</h2>
+        <p>
+          For privacy questions, API review verification, or data deletion inquiries regarding
+          Melancholynee Aerie Studio, please reach out via our official Pinterest business profile at
+          <a href="https://www.pinterest.com/melancholyneaerie/" target="_blank" rel="noopener noreferrer"
+            >https://www.pinterest.com/melancholyneaerie/</a
+          >.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Melancholynee Aerie Studio &middot; Independent Editorial Workspace</span>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a
+          href="https://www.pinterest.com/melancholyneaerie/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Pinterest (@melancholyneaerie)
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
